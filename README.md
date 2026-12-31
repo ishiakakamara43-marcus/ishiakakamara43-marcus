@@ -245,35 +245,9 @@ I'm always interested in connecting with people who share an interest in technol
 
 Whether you want to discuss a project, explore a collaboration, or simply connect, feel free to reach out.
 
-<div align="center">
 
-<a href="https://elitemarcus.netlify.app/">
-<img src="https://img.shields.io/badge/Visit%20My%20Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
 
-<a href="mailto:ishiakakamara43@gmail.com">
-<img src="https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
 
-<a href="https://wa.me/message/3GGXALBNURM2D1">
-<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
-</a>
-
-<a href="https://youtube.com/@elitemarcus934?si=89Og5Tc1rS2-ZhVy">
-<img src="https://img.shields.io/badge/Subscribe%20on%20YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-</a>
-
-<a href="https://instagram.com/elitemarcus934">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-
-<a href="https://www.linkedin.com/in/elite-marcus-436b452a6/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-</div>
-
----
 
 <div align="center">
 
