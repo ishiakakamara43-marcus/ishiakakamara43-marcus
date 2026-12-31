@@ -1,192 +1,123 @@
 <div align="center">
 
-<img src="./assets/elite-marcus-banner.png" width="100%" alt="Ishiaka Kamara - Elite Marcus Professional Technology Banner"/>
+# Ishiaka Kamara
+### Popularly known as **ELITE MARCUS**
 
-# 👋 Hi there, I'm Ishiaka Kamara!
+**Web Developer · Software Engineer · Digital Marketer · Content Creator**
 
-### Popularly known as ELITE MARCUS
+📍 Freetown, Sierra Leone
 
-**Web Developer | Software Engineer | Digital Marketer | Content Creator**
+Building useful digital solutions through technology, creativity, and continuous learning.
 
-[![Portfolio](https://img.shields.io/badge/🌐_My_Portfolio-Visit_Website-blue?style=for-the-badge)](https://elitemarcus.netlify.app)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ishiakakamara43@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://elitemarcus.netlify.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ishiakakamara43-marcus)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elite-marcus-436b452a6/)
 
 </div>
 
 ---
 
-## 🙋‍♂️ I'm Glad to Meet You!
+## 👋 About Me
 
-I'm **Ishiaka Kamara**, popularly known as **Elite Marcus**, a technology student, web developer, software engineering enthusiast, digital marketer, and content creator from Freetown, Sierra Leone.
+I'm **Ishiaka Kamara**, popularly known as **Elite Marcus**, a technology student, software developer, digital marketer, and content creator based in Freetown, Sierra Leone.
 
-I'm passionate about technology, innovation, and building digital solutions that address real-world problems.
+I enjoy using technology to solve problems, develop practical applications, and create digital experiences that make everyday tasks easier.
 
-My journey combines software development, digital marketing, online business, and content creation. Since 2019, I have been exploring digital marketing and online business opportunities while continuously developing my technical knowledge and practical software development skills.
+My interests and experience include:
 
-I believe technology is more than writing code. It's about identifying problems, developing solutions, and making life easier for people.
+- **Software Development:** Building websites, web applications, desktop applications, and database-driven systems.
+- **Database Development:** Database design, management, integration, and application connectivity.
+- **Digital Marketing:** Creating and promoting digital products, running online advertising campaigns, and developing marketing strategies.
+- **Content Creation:** Producing educational and technology-related content, tutorials, and digital media.
 
-## 🔭 What I'm Currently Working On
+I have been involved in digital marketing since 2019, while continuing to develop my skills in software engineering and application development.
 
-- 🌐 Developing and improving my personal portfolio website.
-- 💻 Building and improving practical software applications.
-- 🖥️ Working on CIAMS (Computer Inventory & Asset Management System).
-- ⚽ Developing Marcus Pitch, a football predictions and subscription platform.
-- 🚀 Exploring new ways to use technology to solve everyday problems.
+## 🚀 What I'm Working On
 
-🌐 **Explore my portfolio:** [https://elitemarcus.netlify.app](https://elitemarcus.netlify.app)
+Currently developing **Marcus Pitch**, a football analysis and predictions platform designed to present match insights, predictions, and subscription-based content.
 
-## 🌱 What I'm Currently Learning
+I'm also continuously improving my software development skills and exploring better ways to build useful digital products.
 
-- Software engineering and application development.
-- Python programming.
-- JavaScript and Node.js.
-- Backend development and API integration.
-- Database design, management, and integration.
-- Modern web development techniques.
-- Software architecture and problem-solving.
-- Building scalable and practical digital solutions.
+## 🛠️ Technical Skills
 
-I believe learning is a continuous process, and I'm always looking for opportunities to improve my knowledge and become a better developer.
+<div align="center">
 
-## 👯 I'm Looking to Collaborate On
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-I'm open to collaborating with developers, designers, entrepreneurs, and technology enthusiasts on projects that make a positive difference.
+</div>
 
-I'm particularly interested in:
+## 💻 Featured Projects
 
-- Web and software application development.
-- Innovative technology projects.
-- Business management and automation systems.
-- Educational technology solutions.
-- Open-source projects.
-- Projects focused on solving real-world problems.
-- Digital innovation and community development.
+### 1. Computer Inventory & Asset Management System (CIAMS)
 
-My goal is to contribute to projects that improve people's lives and help make the world a better place through technology.
+A desktop application designed to help businesses, offices, and organizations manage their inventory and assets efficiently.
 
-## 🤔 I'm Looking for Help With
+**Focus:** Asset management, inventory tracking, database integration, and workspace management.
 
-I'm always willing to learn from experienced developers and technology professionals.
+[View Project on GitHub](https://github.com/ishiakakamara43-marcus/CIAMS)
 
-I would appreciate guidance and collaboration in areas such as:
+### 2. Visit Salone
 
-- Solving complex software development problems.
-- Improving application architecture.
-- Advanced backend development.
-- Database optimization and management.
-- Building secure and scalable applications.
-- Debugging and troubleshooting difficult technical issues.
-- Exploring new technologies and development practices.
+A tourism website developed to showcase Sierra Leone's attractive destinations and help visitors discover places, explore travel opportunities, and plan trips.
 
-I believe that learning from others is one of the best ways to grow professionally.
+**Focus:** Tourism, website development, and digital experiences.
 
-## 💬 Ask Me About
-
-Feel free to ask me about anything related to:
-
-- Software engineering.
-- Web development.
-- Python programming.
-- JavaScript and Node.js.
-- Database design and management.
-- Website development.
-- Desktop application development.
-- Digital marketing.
-- Online business and digital products.
-- Content creation and technology.
-
-I'm always happy to exchange ideas, share experiences, and learn something new.
-
-## 📫 How to Reach Me
-
-You can connect with me through the following platforms:
-
-- 🌐 **Portfolio:** [Elite Marcus Portfolio](https://elitemarcus.netlify.app)
-- 📧 **Email:** [ishiakakamara43@gmail.com](mailto:ishiakakamara43@gmail.com)
-- 💼 **LinkedIn:** [Elite Marcus](https://www.linkedin.com/in/elite-marcus-436b452a6/)
-- ▶️ **YouTube:** [Elite Marcus](https://youtube.com/@elitemarcus934)
-- 📸 **Instagram:** [@elitemarcus934](https://instagram.com/elitemarcus934)
-- 🎵 **TikTok:** [@elitemarcus001](https://tiktok.com/@elitemarcus001)
-- 💬 **Telegram:** [Elite Marcus](https://t.me/elitemarcus934)
-- 💻 **GitHub:** [My GitHub Profile](https://github.com/ishiakakamara43-marcus)
-
-## 😄 Pronouns
-
-He/Him.
-
-## ⚡ A Little Fun Fact About Me
-
-I enjoy joking and having fun, but when it comes to my goals, personal development, and responsibilities, I'm serious and focused.
-
-I'm also a big fan of **Dancehall music**. I enjoy listening to it, especially when I'm working, creating something, or spending time on my projects.
-
-For me, it's all about maintaining a balance between enjoying life and staying committed to my ambitions.
-
----
-
-## 🛠️ Technologies & Tools
-
-These are some of the programming languages and technologies I work with and continue to explore.
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,js,html,css,nodejs,express,electron,mysql,postgres,supabase,git,github,vscode" />
-</p>
-
----
-
-## 🚀 My Featured Projects
-
-### 1. CIAMS
-**Computer Inventory & Asset Management System**
-
-A software application designed to help offices, shops, businesses, and organizations manage their assets and inventory.
-
-🔗 [Explore CIAMS](https://github.com/ishiakakamara43-marcus/CIAMS)
-
-### 2. Visit Sierra Leone
-
-A tourism website designed to showcase beautiful destinations in Sierra Leone and help visitors explore locations and plan their trips.
-
-🔗 [Explore Visit Sierra Leone](https://github.com/ishiakakamara43-marcus/VisitSalone-FinalProject-Webdsign-DIT1102Group2)
+[View Project on GitHub](https://github.com/ishiakakamara43-marcus/VisitSalone-FinalProject-Webdsign-DIT1102Group2)
 
 ### 3. Student Information Management System
 
-A software project focused on organizing and managing student information and academic records.
+A system developed to support the organization and management of student information.
+
+**Focus:** Information management, database development, and application design.
 
 ### 4. Marcus Pitch
 
-A football predictions and subscription platform focused on providing football analysis and prediction content.
+A football analysis and predictions platform currently under development.
 
-### 5. Personal Portfolio Website
-
-My personal website, showcasing my professional identity, skills, projects, and digital journey.
-
-🌐 [Visit My Website](https://elitemarcus.netlify.app)
+**Focus:** Sports content, match analysis, prediction presentation, and subscription-based digital services.
 
 ---
 
-## 📊 My GitHub Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ishiakakamara43-marcus&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ishiakakamara43-marcus&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishiakakamara43-marcus&layout=compact&theme=tokyonight&hide_border=true" width="48%"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishiakakamara43-marcus&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img src="https://streak-stats.demolab.com?user=ishiakakamara43-marcus&theme=tokyonight&hide_border=true" width="70%"/>
+<img src="https://streak-stats.demolab.com?user=ishiakakamara43-marcus&theme=tokyonight&hide_border=true" />
 
 </div>
 
+## 📱 Connect With Me
+
+I'm open to connecting with developers, technology enthusiasts, businesses, and people interested in collaboration and learning.
+
+- **Email:** [ishiakakamara43@gmail.com](mailto:ishiakakamara43@gmail.com)
+- **LinkedIn:** [Elite Marcus](https://www.linkedin.com/in/elite-marcus-436b452a6/)
+- **YouTube:** [@elitemarcus934](https://youtube.com/@elitemarcus934)
+- **Instagram:** [@elitemarcus934](https://instagram.com/elitemarcus934)
+- **TikTok:** [@elitemarcus001](https://tiktok.com/@elitemarcus001)
+- **Telegram:** [@elitemarcus934](https://t.me/elitemarcus934)
+
 ---
 
 <div align="center">
 
-### BUILD • INNOVATE • GROW
+### "Learn continuously. Build boldly. Create with purpose."
 
-*"Turning ideas into powerful digital solutions."*
-
-**Thank you for visiting my GitHub profile!**
-
-⭐ Feel free to explore my repositories and connect with me.
+**Thanks for visiting my GitHub profile!**
 
 </div>
