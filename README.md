@@ -1,5 +1,12 @@
 <div align="center">
 
+<img src="<img width="2172" height="724" alt="Elite Marcus_ Developer Creator Banner" src="https://github.com/user-attachments/assets/aa400c4b-6208-46b2-b44f-47d223c58835" />
+" alt="Ishiaka Kamara - Elite Marcus | Software Engineer, Web Developer, Digital Marketer and Content Creator" width="100%"/>
+
+</div>
+
+<div align="center">
+
 # ISHIAKA KAMARA
 ### ELITE MARCUS
 
@@ -7,24 +14,24 @@
 
 Freetown, Sierra Leone
 
-<p>
+<p align="center">
   <a href="https://elitemarcus.netlify.app/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20My%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://github.com/ishiakakamara43-marcus">
-    <img src="https://img.shields.io/badge/GITHUB-My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="https://www.linkedin.com/in/elite-marcus-436b452a6/">
-    <img src="https://img.shields.io/badge/LINKEDIN-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://youtube.com/@elitemarcus934?si=89Og5Tc1rS2-ZhVy">
-    <img src="https://img.shields.io/badge/YOUTUBE-My%20Channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+  <a href="https://youtube.com/@elitemarcus934">
+    <img src="https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
   </a>
   <a href="https://instagram.com/elitemarcus934">
-    <img src="https://img.shields.io/badge/INSTAGRAM-Follow%20Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
   <a href="https://wa.me/message/3GGXALBNURM2D1">
-    <img src="https://img.shields.io/badge/WHATSAPP-Chat%20With%20Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+    <img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
   </a>
 </p>
 
@@ -245,9 +252,35 @@ I'm always interested in connecting with people who share an interest in technol
 
 Whether you want to discuss a project, explore a collaboration, or simply connect, feel free to reach out.
 
+<div align="center">
 
+<a href="https://elitemarcus.netlify.app/">
+<img src="https://img.shields.io/badge/Visit%20My%20Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+</a>
 
+<a href="mailto:ishiakakamara43@gmail.com">
+<img src="https://img.shields.io/badge/Email%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
+<a href="https://wa.me/message/3GGXALBNURM2D1">
+<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+</a>
+
+<a href="https://youtube.com/@elitemarcus934?si=89Og5Tc1rS2-ZhVy">
+<img src="https://img.shields.io/badge/Subscribe%20on%20YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+</a>
+
+<a href="https://instagram.com/elitemarcus934">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
+
+<a href="https://www.linkedin.com/in/elite-marcus-436b452a6/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+</div>
+
+---
 
 <div align="center">
 
