@@ -145,7 +145,6 @@ The system focuses on making asset tracking and inventory administration more or
 
 **Technologies:** Electron, Node.js, Express, PostgreSQL and related web technologies.
 
-[View CIAMS Source Code](https://github.com/ishiakakamara43-marcus/CIAMS)
 
 ### 02. Visit Salone
 
@@ -162,7 +161,7 @@ The project aims to give visitors an opportunity to discover interesting destina
 - Visitor experience.
 - Travel planning and communication features.
 
-[View Visit Salone Source Code](https://github.com/ishiakakamara43-marcus/VisitSalone-FinalProject-Webdsign-DIT1102Group2)
+[View Visit Salone Website](https://app.netlify.com/projects/visitsalone/overview)
 
 ### 03. Student Information Management System
 
@@ -217,19 +216,6 @@ These are some of the programming languages, frameworks, databases, and developm
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,netlify" alt="Development tools"/>
 
-</div>
-
-## 📈 GitHub Activity
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ishiakakamara43-marcus&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishiakakamara43-marcus&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages"/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=ishiakakamara43-marcus&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
-</div>
 
 ## 🎯 My Interests & Goals
 
