@@ -1,7 +1,7 @@
 <div align="center">
 
 <img width="2172" height="724" alt="Elite Marcus_ Developer Creator Banner" src="https://github.com/user-attachments/assets/aa400c4b-6208-46b2-b44f-47d223c58835" />
-" alt="Ishiaka Kamara - Elite Marcus | Software Engineer, Web Developer, Digital Marketer and Content Creator" width="100%"/>
+Ishiaka Kamara - Elite Marcus | Software Engineer, Web Developer, Digital Marketer and Content Creator
 
 </div>
 
