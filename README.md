@@ -30,7 +30,7 @@ Freetown, Sierra Leone
   <a href="https://instagram.com/elitemarcus934">
     <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
-  <a href="https://wa.me/message/3GGXALBNURM2D1">
+  <a href="https://wa.me/23275080744">
     <img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
   </a>
 </p>
